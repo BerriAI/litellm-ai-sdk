@@ -67,7 +67,7 @@
   "devDependencies": {
     "@types/node": "^22.0.0",
     "ai": "^7.1.21",
-    "tsup": "^8.5.0",
+    "tsup": "^9.0.0",
     "typescript": "^5.9.0",
     "vitest": "^3.2.0",
     "zod": "^4.6.7"
